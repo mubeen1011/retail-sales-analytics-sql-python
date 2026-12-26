@@ -1,0 +1,18 @@
+{
+  "completed_orders": 1123,
+  "revenue_cents": 13736305,
+  "gross_profit_cents": 6841005,
+  "source_rows": 1218,
+  "unique_valid_orders": 1200,
+  "duplicates_removed": 15,
+  "invalid_rows": 3,
+  "rejected_ids": [
+    "BAD001",
+    "BAD002",
+    "BAD003"
+  ],
+  "returned_orders": 77,
+  "gross_margin_pct": 49.8,
+  "avg_order_value_eur": 122.32,
+  "return_rate_pct": 6.42
+}

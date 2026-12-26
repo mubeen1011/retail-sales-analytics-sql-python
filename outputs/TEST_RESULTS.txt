@@ -1,0 +1,9 @@
+test_dashboard (__main__.AnalyticsTests.test_dashboard) ... ok
+test_quality (__main__.AnalyticsTests.test_quality) ... ok
+test_reconciled (__main__.AnalyticsTests.test_reconciled) ... ok
+test_returns_excluded (__main__.AnalyticsTests.test_returns_excluded) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.853s
+
+OK
